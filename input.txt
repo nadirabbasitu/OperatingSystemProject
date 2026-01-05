@@ -1,0 +1,3 @@
+The concept of a "vector" as a built-in, dynamically resizable data structure is not part of the standard C language. 
+The standard C language uses arrays with a fixed size determined at compile time. 
+The term "vector" is used in C in other contexts, and a data structure mimicking a C++ vector can be implemented manually.
